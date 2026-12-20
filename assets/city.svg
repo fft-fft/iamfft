@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 100" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ffbe86"/><stop offset=".75" stop-color="#ffe8b6"/>
+    </linearGradient>
+    <pattern id="sleepers" width="7" height="6" patternUnits="userSpaceOnUse">
+      <path fill="#af5f54" d="M0 0h3v6H0z"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h168v100H0z"/>
+  <path fill="#fff4a7" d="M136 8h13v2h4v4h2v4h2v12h-2v4h-3v3h-4v2h-13v-2h-3v-3h-3v-5h-2V18h2v-5h3v-3h4z"/>
+  <path fill="#fff6d9" d="M0 17h6v-4h7v-3h9v2h6v4h13v3H0zm84-6h6V9h7V6h9v3h5v3H84zm67 21h4v-3h7v-3h6v10h-17z"/>
+  <path fill="#ffa56d" d="M0 61h6v-9h9v6h5V43h11v-3h7v20h95V48h6v-7h9v13h7v-9h7v20h6v35H0z"/>
+  <path fill="#eb8364" d="M0 71h4v-7h6V42H8v-6h2v-3h2V21h2v12h2v3h2v6h-2v13h5v19h112V62h12v8h12V55h8v13h3v32H0z"/>
+  <path fill="#c76856" d="M0 81h4v-5h7v5h7V71h4v-5h7v17h110v-6h8v6h15V72h6v28H0z"/>
+  <path fill="#ffdf96" d="M6 67h2v3H6zm154-9h2v3h-2zm0 6h2v3h-2zM0 87h168v13H0z"/>
+  <path fill="url(#sleepers)" d="M0 90h168v6H0z"/>
+  <path fill="#884c4e" d="M0 89h168v2H0zm0 6h168v2H0z"/>
+</svg>

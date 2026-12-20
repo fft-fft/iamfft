@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我叫方方土</title>
+  <meta name="description" content="我叫方方土的个人主页。这里放正在做的产品、上架助手，以及自我介绍和社媒主页。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main" data-i18n="skip">跳到正文</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 16 16"><path d="M7 1h2v10h2V9h2V7h2v4h-2v2h-2v2H5v-2H3v-2H1V7h2v2h2v2h2z"/></symbol>
+    <symbol id="go" viewBox="0 0 16 16"><path d="M4 2h10v10h-2V6h-2v2H8v2H6v2H4v2H2v-3h2V9h2V7h2V5h2V4H4z"/></symbol>
+    <symbol id="star" viewBox="0 0 10 10"><path d="M4 0h2v3h1v1h3v2H7v1H6v3H4V7H3V6H0V4h3V3h1z"/></symbol>
+  </svg>
+  <main>
+    <div class="sky">
+      <header class="wrap">
+        <a class="brand" href="#top">
+          <img src="favicon.svg" alt="" width="38" height="38">
+          <svg aria-hidden="true" viewBox="0 0 32 14">
+            <path d="M2 14V7H0V4h2V2h2V0h6v3H6v1h4v3H6v7zm11 0V7h-2V4h2V2h2V0h6v3h-4v1h4v3h-4v7zm11-2V7h-2V4h2V1h4v3h4v3h-4v4h4v3h-6v-2z"/>
+          </svg>
+          <span class="sr" data-i18n="brand">方方土</span>
+          <span class="sr" data-i18n="hero.kicker">个人主页</span>
+        </a>
+        <nav aria-label="Primary">
+          <a href="#products" data-i18n="nav.products">产品</a>
+          <a href="#skill" data-i18n="nav.skill">Skill</a>
+          <a href="#about" data-i18n="nav.about">关于</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="zh" lang="zh-Hans" aria-pressed="true" data-i18n="lang.zh">中文</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false" data-i18n="lang.en">EN</button>
+        </div>
+      </header>
+      <div class="wrap hero" id="main" tabindex="-1">
+        <div class="hero-copy">
+          <h1>
+            <span class="sr" data-i18n="hero.title">我叫方方土</span>
+            <img src="assets/name.svg" alt="" width="490" height="90">
+          </h1>
+          <p data-i18n="hero.lead">做能用的 skill、开源和软件工具。关心怎么把 AI 真正用起来，也关心做完之后别人打不打得开。</p>
+          <div class="actions">
+            <a class="button" href="#products"><span data-i18n="hero.products">看产品</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="button secondary" href="#about" data-i18n="hero.about">关于我</a>
+          </div>
+        </div>
+        <div class="scene" aria-hidden="true">
+          <img class="island" src="assets/island.svg" width="540" height="450" alt="">
+          <img class="heart" src="assets/heart.svg" alt="">
+          <svg class="spark one"><use href="#star"/></svg>
+          <svg class="spark two"><use href="#star"/></svg>
+          <svg class="spark three"><use href="#star"/></svg>
+          <svg class="spark four"><use href="#star"/></svg>
+        </div>
+      </div>
+      <div class="clouds" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+    </div>
+
+    <div class="wrap work" role="group" data-i18n-aria="hero.panel" aria-label="现在能打开的几件事">
+      <section id="products">
+        <div class="heading">
+          <h2>
+            <svg aria-hidden="true" viewBox="0 0 24 22">
+              <path d="M0 2h2V0h8v2h2v2h10v2h2v14h-2v2H2v-2H0z"/>
+              <path fill="#ffb532" d="M2 2h7v2h2v2h11v3H2z"/>
+              <path fill="#fff7d0" d="M3 7h18v3H3z"/>
+              <path fill="#ffda54" d="M2 10h20v10H2z"/>
+              <path fill="#fff09a" d="M2 10h20v2H2z"/>
+            </svg>
+            <span data-i18n="products.title">产品</span>
+          </h2>
+          <p data-i18n="products.lead">点进去会打开对应的产品官网。以后有新产品，会继续加在这里。</p>
+        </div>
+        <div class="product-grid" id="product-grid">
+          <a class="product" href="https://fft-fft.github.io/keep-awake-for-ai/">
+            <div class="product-shot awake">
+              <img src="assets/keep-awake.png" alt="Keep Awake for AI 菜单栏面板" data-i18n-alt="products.awake.alt">
+            </div>
+            <div class="product-body">
+              <h3 data-i18n="products.awake.title">Keep Awake for AI</h3>
+              <p data-i18n="products.awake.text">macOS 菜单栏应用。盖子开着时，开始一段有上限的保持清醒，人离开后本机任务还能继续跑。</p>
+              <span class="product-go" data-i18n="products.awake.go">打开产品官网</span>
+            </div>
+          </a>
+          <a class="product" href="https://fft-fft.github.io/metro-ticket/">
+            <div class="product-shot metro">
+              <img src="assets/metro-ticket.jpg" alt="上海地铁小小售票机游戏画面" data-i18n-alt="products.metro.alt">
+            </div>
+            <div class="product-body">
+              <h3 data-i18n="products.metro.title">上海地铁小小售票机</h3>
+              <p data-i18n="products.metro.text">给学龄前小朋友认上海地铁站名的网页小游戏。听站名、看线路颜色，在线路图上点对车站就能出票。</p>
+              <span class="product-go" data-i18n="products.metro.go">打开产品官网</span>
+            </div>
+          </a>
+        </div>
+      </section>
+      <section id="skill">
+        <div class="heading">
+          <h2>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M10 0h4v4h2v3h3v2h4v4h-4v2h-3v3h-2v5h-4v-5H8v-3H5v-2H1V9h4V7h3V4h2z"/>
+              <path fill="#ad92ff" d="M11 5h2v3h2v2h4v2h-4v2h-2v3h-2v-3H9v-2H5v-2h4V8h2z"/>
+              <path fill="#ffb532" d="M20 0h2v2h2v2h-2v2h-2V4h-2V2h2zM2 17h2v2h2v2H4v2H2v-2H0v-2h2z"/>
+            </svg>
+            <span data-i18n="skill.title">Skill</span>
+          </h2>
+          <p data-i18n="skill.lead">装进自己的 AI 助手里用的技能。现在先放上架助手。</p>
+        </div>
+        <article class="skill">
+          <a class="shelf" href="https://skillpay.alipay.com/creator/shelf/product?productId=P0806000216802577&amp;merchantId=2088702637989542">
+            <img src="assets/skill-shelf.png" width="748" height="1022" alt="AI编程上架助手货架商品卡" data-i18n-alt="skill.alt">
+          </a>
+          <div class="skill-copy">
+            <span class="caption" data-i18n="hero.stat3.text">把作品送到别人能用</span>
+            <h3 data-i18n="skill.name">AI编程上架助手by方方土</h3>
+            <p data-i18n="skill.text">给不会写代码、但已经用 AI 做出网站、App 或小程序的人。东西做出来了，还差别人打得开的那一步。助手一次只带你过一件：部署、域名、备案、微信打不开、商店审核。</p>
+            <p class="note" data-i18n="skill.note">这个介绍页和仓库里没有技能正文，买了才安装。</p>
+            <p class="price" data-i18n="skill.price">一次性 6 元，以货架页面当时显示的价格为准</p>
+            <div class="actions">
+              <a class="button" href="https://skillpay.alipay.com/creator/shelf/product?productId=P0806000216802577&amp;merchantId=2088702637989542"><span data-i18n="skill.buy">去购买</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+              <a class="button secondary" href="https://fft-fft.github.io/vibe-publish-helper/"><span data-i18n="skill.intro">看介绍</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+    <section id="about">
+      <div class="wrap">
+        <div class="heading">
+          <h2><img src="favicon.svg" alt="" width="36" height="36"><span data-i18n="about.title">关于</span></h2>
+          <p data-i18n="about.lead">公开名称是「我叫方方土」。X、抖音、小红书用同一个名字。</p>
+        </div>
+        <div class="about">
+          <div class="about-copy">
+            <p data-i18n="about.p1">我做了 12 年开发，长期在一线写前端。现在更关心两件事：怎么把 AI 真正用起来，以及做完的东西怎样交到别人手里。</p>
+            <p data-i18n="about.p2">所以我会做能直接用的 skill、开源项目和软件工具。有的给自己提效，有的给小朋友玩，有的帮不会写代码的人把作品发出去。</p>
+            <p data-i18n="about.p3">想找我，可以从下面这些主页进来。</p>
+          </div>
+          <aside class="profiles">
+            <h3 data-i18n="social.title">在这些地方找我</h3>
+            <ul class="social-list">
+              <li>
+                <a href="https://x.com/iamfft">
+                  <span><strong data-i18n="social.x">X</strong><small>我叫方方土</small></span>
+                  <em data-i18n="social.open">打开</em>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.douyin.com/user/MS4wLjABAAAAId0pvgraUL2MkjsNdGXAzYONcGzvJ6MpXg0lkh5bubf3KAMJL7e52Cpavz5F6gox">
+                  <span><strong data-i18n="social.douyin">抖音</strong><small>我叫方方土</small></span>
+                  <em data-i18n="social.open">打开</em>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.xiaohongshu.com/user/profile/6ae72f94000000000c02f002">
+                  <span><strong data-i18n="social.xhs">小红书</strong><small>我叫方方土</small></span>
+                  <em data-i18n="social.open">打开</em>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/fft-fft">
+                  <span><strong data-i18n="social.github">GitHub</strong><small>fft-fft</small></span>
+                  <em data-i18n="social.open">打开</em>
+                </a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span data-i18n="footer">我叫方方土 · 全平台同名</span>
+      <a href="#top" aria-label="回到顶部" data-i18n-aria="back"><svg aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

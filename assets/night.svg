@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 168 100" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#334382"/><stop offset="1" stop-color="#8c8cea"/>
+    </linearGradient>
+    <path id="star" fill="#fffce2" d="M2 0h1v2h2v1H3v2H2V3H0V2h2z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h168v100H0z"/>
+  <path fill="#ffe376" d="M18 15h8v2h-3v3h-2v7h2v3h3v2h8v-2h2v4h-2v2h-3v2H18v-2h-3v-3h-2v-3h-2v-8h2v-3h2v-2h3z"/>
+  <path fill="#fff1a0" d="M18 15h8v2h-5v2h-3v4h-2v7h2v4h4v2h9v2H18v-2h-3v-3h-2v-3h-2v-8h2v-3h2v-2h3z"/>
+  <use xlink:href="#star" x="30" y="20"/><use xlink:href="#star" x="145" y="35"/>
+  <use xlink:href="#star" x="15" y="62"/><use xlink:href="#star" x="130" y="11"/>
+  <path fill="#c9eaff" d="M7 8h1v1H7zm15 45h2v2h-2zm17-43h1v1h-1zm90 25h2v2h-2zm26-19h2v2h-2zm-18 38h1v1h-1zm22 10h2v2h-2zm-125-20h1v1h-1zm-29 1h1v1H5zm29 25h2v2h-2z"/>
+  <path fill="#9dacf9" d="M0 74h9v3h7v4h10v3h5v3h11V74h9v-4h67v7h7v-4h11v-3h8v-6h12v4h5v5h7v27H0z"/>
+  <path fill="#6874cc" d="M0 81h7v3h8v3h6v4h13v3h91V83h9v-3h10v-4h9v-3h9v3h6v24H0z"/>
+  <path fill="#424f98" d="M0 88h11v3h7v3h8v3h98v-3h10v-4h14v-3h9v-3h11v16H0z"/>
+</svg>
