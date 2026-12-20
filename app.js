@@ -1,7 +1,7 @@
 const I18N = {
   zh: {
     "meta.title": "我叫方方土",
-    "meta.description": "我叫方方土的个人主页。这里放正在做的产品、上架助手，以及自我介绍和社媒主页。",
+    "meta.description": "我叫方方土的个人主页。这里放正在做的产品、上架助手，以及社媒主页。",
     "skip": "跳到正文",
     "back": "回到顶部",
     "brand": "方方土",
@@ -12,7 +12,6 @@ const I18N = {
     "lang.en": "EN",
     "hero.kicker": "个人主页",
     "hero.title": "我叫方方土",
-    "hero.lead": "做能用的 skill、开源和软件工具。关心怎么把 AI 真正用起来，也关心做完之后别人打不打得开。",
     "hero.products": "看产品",
     "hero.about": "关于我",
     "hero.panel": "现在能打开的几件事",
@@ -56,7 +55,7 @@ const I18N = {
   },
   en: {
     "meta.title": "我叫方方土",
-    "meta.description": "Personal site of 我叫方方土. Products, the publish-helper skill, a short bio, and social profiles.",
+    "meta.description": "Personal site of 我叫方方土. Products, the publish-helper skill, and social profiles.",
     "skip": "Skip to content",
     "back": "Back to top",
     "brand": "Fangfangtu",
@@ -67,7 +66,6 @@ const I18N = {
     "lang.en": "EN",
     "hero.kicker": "Personal site",
     "hero.title": "我叫方方土",
-    "hero.lead": "I make skills, open-source projects, and software tools that people can actually use. I care about putting AI to work, and about getting finished work into other people's hands.",
     "hero.products": "See products",
     "hero.about": "About me",
     "hero.panel": "A few things you can open now",

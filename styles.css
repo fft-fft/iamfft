@@ -67,14 +67,7 @@ nav a:hover, .lang button[aria-pressed="false"]:hover { text-decoration: underli
 .hero-copy { padding-bottom: 6px; }
 h1 { width: 88%; max-width: 470px; }
 h1 img { filter: drop-shadow(0 5px #fff); }
-.hero p {
-  max-width: 26em;
-  text-wrap: balance;
-  margin: 29px 0 32px;
-  font-size: clamp(17px, 1.44vw, 20px);
-  line-height: 1.9;
-  font-weight: 400;
-}
+.hero .actions { margin-top: 32px; }
 .actions { flex-wrap: wrap; gap: 20px; }
 .button {
   justify-content: center;
@@ -182,7 +175,7 @@ footer a { display: grid; place-items: center; background: var(--ink); color: wh
 
 @media (max-width: 1050px) {
   .wrap { width: 88%; }
-  .hero p { font-size: 16px; margin: 24px 0 28px; max-width: 95%; }
+  .hero .actions { margin-top: 28px; }
   .hero { padding-block: 55px 96px; }
   .scene { width: 94%; margin-left: 6%; }
   .clouds i:nth-child(4) { bottom: 11%; }
@@ -206,8 +199,7 @@ footer a { display: grid; place-items: center; background: var(--ink); color: wh
   .hero-copy { padding: 0; }
   h1 { margin-inline: auto; max-width: 360px; }
   h1 img { filter: drop-shadow(0 3px white); }
-  .hero p { margin: 22px auto 23px; line-height: 1.8; max-width: 26em; text-wrap: balance; }
-  .hero .actions { justify-content: center; }
+  .hero .actions { margin-top: 23px; justify-content: center; }
   .actions { gap: 16px; }
   .button { min-width: 114px; min-height: 46px; font-size: 15px; padding: 7px 16px; gap: 9px; }
   .scene { width: 85%; max-width: 340px; margin: 0 auto; }
@@ -239,7 +231,6 @@ footer a { display: grid; place-items: center; background: var(--ink); color: wh
   .brand svg { width: 36px; }
   nav { font-size: 14px; gap: 16px; }
   .lang { font-size: 13px; gap: 0; }
-  .hero p { font-size: 15px; }
   .hero { padding-top: 38px; gap: 38px; }
 }
 @media (max-width: 410px) {
@@ -252,7 +243,7 @@ footer a { display: grid; place-items: center; background: var(--ink); color: wh
   .lang button { min-width: 30px; }
   .hero { padding-top: 34px; gap: 34px; }
   .clouds i:nth-child(1) { top: 9%; }
-  .hero p { margin: 18px auto 20px; }
+  .hero .actions { margin-top: 20px; }
   .button { min-width: 106px; padding-inline: 12px; font-size: 14px; }
   .actions { gap: 12px; }
   .social-list small { margin-left: 8px; font-size: 13px; }
